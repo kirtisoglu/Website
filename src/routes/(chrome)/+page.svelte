@@ -19,7 +19,8 @@
   ];
   const routing = [
     { name: "uav",        title: "Fixed-wing UAV routing: the local search reshaping a route from the depot through the targets." },
-    { name: "rendezvous", title: "Robot rendezvous: a tanker robot leaves its base and meets each worker robot to recharge it." },
+    // Hidden for now, not deleted:
+    // { name: "rendezvous", title: "Robot rendezvous: a tanker robot leaves its base and meets each worker robot to recharge it." },
   ];
 </script>
 
@@ -228,7 +229,7 @@
   :global(.dark) .text a { color: #a5b4fc; border-bottom-color: rgba(165,180,252,0.3); }
   :global(.dark) .text a:hover { border-bottom-color: #a5b4fc; }
 
-  /* ── Animations under the bio: three FalCom clips, then UAV and Rendezvous ── */
+  /* ── Animations under the bio: three FalCom clips, then UAV (Rendezvous hidden) ── */
   .clips {
     display: flex;
     flex-direction: column;

@@ -197,6 +197,7 @@
         </div>
       </div>
 
+      <!-- Rendezvous hidden for now, not deleted:
       <div class="work">
         <div class="work-head">
           <span class="status preprint">Preprint</span>
@@ -217,6 +218,44 @@
         <div class="links">
           <a href="/research/rendezvous/">Project page</a>
         </div>
+      </div>
+      -->
+
+      <div class="work">
+        <div class="work-head">
+          <span class="status preprint">Preprint</span>
+          <h3>Acyclic and Star Colorings of Hypercubes, Grids and Tori</h3>
+        </div>
+        <p class="authors">Kirtisoglu, A.</p>
+        <p class="abstract">
+          An acyclic coloring is a proper vertex coloring with no bichromatic
+          cycle, and a star coloring is one with no bichromatic path on four
+          vertices. We prove that if two bipartite graphs each admit a
+          2-distance coloring with k colors, that is, a coloring in which
+          vertices at distance at most two receive distinct colors, then their
+          Cartesian product has an acyclic coloring with k&nbsp;+&nbsp;1 colors
+          and a star coloring with k&nbsp;+&nbsp;2 colors, and neither number
+          can be reduced in general. For the hypercube Q<sub>d</sub> this gives
+          χ<sub>a</sub>(Q<sub>d</sub>)&nbsp;=&nbsp;d/2&nbsp;+&nbsp;2 and
+          χ<sub>s</sub>(Q<sub>d</sub>)&nbsp;=&nbsp;d/2&nbsp;+&nbsp;3 for
+          infinitely many values of d, namely
+          d&nbsp;=&nbsp;2<sup>r+1</sup>&nbsp;−&nbsp;2 with r&nbsp;≥&nbsp;2. It
+          also shows that χ<sub>s</sub>(Q<sub>d</sub>) is asymptotic to d/2,
+          whereas the best general upper bound, due to Fertin, Raspaud and
+          Reed, was d&nbsp;+&nbsp;1. We also prove that every d-dimensional grid
+          has a star coloring with d&nbsp;+&nbsp;3 colors, which improves the
+          bound 2d&nbsp;+&nbsp;1 of the same authors for d&nbsp;≥&nbsp;4. For
+          products of cycles, Ago and Slivková proved that
+          χ<sub>s</sub>(C<sub>n<sub>1</sub></sub>,&nbsp;…,&nbsp;C<sub>n<sub>d</sub></sub>)&nbsp;≤&nbsp;2d&nbsp;+&nbsp;1
+          whenever every n<sub>i</sub> is even or greater than 2d&nbsp;+&nbsp;3.
+          For even d, we show that every d-dimensional torus whose cycle
+          lengths are divisible by 2(d&nbsp;+&nbsp;1) has acyclic chromatic
+          number d&nbsp;+&nbsp;2 and a star coloring with d&nbsp;+&nbsp;3
+          colors. Finally,
+          χ<sub>s</sub>(C<sub>6i</sub>&nbsp;□&nbsp;C<sub>6j</sub>&nbsp;□&nbsp;C<sub>n</sub>)&nbsp;=&nbsp;6
+          for all i,&nbsp;j&nbsp;≥&nbsp;1 and all n&nbsp;≥&nbsp;3 with
+          n&nbsp;≠&nbsp;5, which disproves a conjecture of Han et al.
+        </p>
       </div>
 
       <div class="work">

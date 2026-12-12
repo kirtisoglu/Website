@@ -28,7 +28,10 @@
 
 <svelte:head>
   <title>Research — Alaittin Kirtisoglu</title>
+  <!-- Rendezvous hidden for now; previous description:
   <meta name="description" content="Papers and talks by Alaittin Kirtisoglu: UAV routing, FalCom sampling for districting and hierarchical facility location, robot rendezvous, graph coloring, and healthcare network design in Chicago." />
+  -->
+  <meta name="description" content="Papers and talks by Alaittin Kirtisoglu: UAV routing, FalCom sampling for districting and hierarchical facility location, graph coloring, and healthcare network design in Chicago." />
 </svelte:head>
 
 <div class="page" in:fade={{ duration: 300 }}>

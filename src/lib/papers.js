@@ -10,6 +10,9 @@ export const groups = [
 
 const ME = 'Alaittin Kirtisoglu';
 
+// Keep a short formula on one line inside an abstract.
+const m = (s) => `<span style="white-space: nowrap">${s}</span>`;
+
 export const papers = [
   {
     id: 'falcom',
@@ -40,6 +43,8 @@ export const papers = [
     ],
     abstract: `We study a routing problem in which a single fixed-wing unmanned aerial vehicle (UAV) selects a subset of targets, each with a time window, and determines the order in which to visit them so as to maximize the total information collected, where the information at a target varies linearly with the arrival time. The UAV chooses a continuous speed on every flight leg and, being unable to hover, may loiter between consecutive targets to delay an arrival when the time window or the information profile makes a later arrival preferable. A nonlinear propulsion model couples speed to energy consumption, and total consumption is bounded by the onboard energy budget. We prove that flying each leg at a single constant speed is energy-optimal, which justifies the per-leg speed model, and formulate the problem as a mixed-integer nonlinear program with an exact reformulation as a mixed-integer second-order cone program. We then develop a matheuristic based on iterated local search in which every candidate route is evaluated using a convex second-order cone program. Experiments on Solomon, Gehring–Homberger, and Cordeau instances calibrated to realistic fixed-wing UAV missions show that the exact approach is limited to small or tightly windowed instances, whereas the matheuristic scales to hundreds of targets and matches or improves on the exact solver’s solutions. Optimizing speed on each leg, rather than cruising at a fixed speed, substantially increases the information collected, and allowing the UAV to loiter adds a further gain.`,
   },
+  // Hidden for now, not deleted: remove the comment markers to show it again.
+  /*
   {
     id: 'rendezvous',
     group: 'review',
@@ -50,6 +55,16 @@ export const papers = [
     video: { thumb: '/videos/thumbs/rendezvous_schedule', full: '/videos/rendezvous_schedule.mp4', alt: 'A tanker robot recharging 15 worker robots at rendezvous places, with the schedule as a Gantt chart.' },
     links: [],
     abstract: `A tanker robot recharges a team of mobile worker robots, meeting each at a rendezvous place of its own choosing, while every robot chooses its speed on every leg under a speed-dependent energy model. We minimise either the total energy under a campaign time limit or the campaign time itself. For a fixed meeting order the problem is a second-order cone program; the meeting order is searched with 2-opt and 3-opt edge exchange heuristics and with fixed-radius, candidate-list and don't-look-bit speed-ups that decide which candidate orders are worth solving.`,
+  },
+  */
+  {
+    id: 'hypercube-coloring',
+    group: 'review',
+    status: 'Preprint',
+    title: 'Acyclic and Star Colorings of Hypercubes, Grids and Tori',
+    authors: [ME],
+    links: [],
+    abstract: `An acyclic coloring is a proper vertex coloring with no bichromatic cycle, and a star coloring is one with no bichromatic path on four vertices. We prove that if two bipartite graphs each admit a 2-distance coloring with k colors, that is, a coloring in which vertices at distance at most two receive distinct colors, then their Cartesian product has an acyclic coloring with ${m('k + 1')} colors and a star coloring with ${m('k + 2')} colors, and neither number can be reduced in general. For the hypercube Q<sub>d</sub> this gives ${m('χ<sub>a</sub>(Q<sub>d</sub>) = d/2 + 2')} and ${m('χ<sub>s</sub>(Q<sub>d</sub>) = d/2 + 3')} for infinitely many values of d, namely ${m('d = 2<sup>r+1</sup> − 2')} with ${m('r ≥ 2')}. It also shows that χ<sub>s</sub>(Q<sub>d</sub>) is asymptotic to d/2, whereas the best general upper bound, due to Fertin, Raspaud and Reed, was ${m('d + 1')}. We also prove that every d-dimensional grid has a star coloring with ${m('d + 3')} colors, which improves the bound ${m('2d + 1')} of the same authors for ${m('d ≥ 4')}. For products of cycles, Ago and Slivková proved that ${m('χ<sub>s</sub>(C<sub>n<sub>1</sub></sub>, …, C<sub>n<sub>d</sub></sub>) ≤ 2d + 1')} whenever every n<sub>i</sub> is even or greater than ${m('2d + 3')}. For even d, we show that every d-dimensional torus whose cycle lengths are divisible by ${m('2(d + 1)')} has acyclic chromatic number ${m('d + 2')} and a star coloring with ${m('d + 3')} colors. Finally, ${m('χ<sub>s</sub>(C<sub>6i</sub> □ C<sub>6j</sub> □ C<sub>n</sub>) = 6')} for all ${m('i, j ≥ 1')} and all ${m('n ≥ 3')} with ${m('n ≠ 5')}, which disproves a conjecture of Han et al.`,
   },
   {
     id: 'bicolored-paths',
