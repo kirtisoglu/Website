@@ -22,6 +22,8 @@
     // Hidden for now, not deleted:
     // { name: "rendezvous", title: "Robot rendezvous: a tanker robot leaves its base and meets each worker robot to recharge it." },
   ];
+  // All clips in one row.
+  const clips = [...falcom, ...routing];
 </script>
 
 <Head/>
@@ -91,24 +93,8 @@
       </p>
 
       <div class="clips" aria-label="Animations from my research">
-        <div class="clip-row r1">
-          {#each falcom as c}
-            <video
-              class="clip"
-              src={`/videos/home/${c.name}.mp4`}
-              poster={`/videos/home/${c.name}.jpg`}
-              autoplay
-              muted
-              loop
-              playsinline
-              preload="auto"
-              title={c.title}
-              aria-label={c.title}
-            ></video>
-          {/each}
-        </div>
-        <div class="clip-row r2">
-          {#each routing as c}
+        <div class="clip-row">
+          {#each clips as c}
             <video
               class="clip"
               src={`/videos/home/${c.name}.mp4`}
@@ -132,7 +118,7 @@
 <style>
   /* Sized to fit on one laptop screen (e.g. 1366×768) with the header and footer. */
   .home {
-    --tile: clamp(100px, calc((100vh - 500px) / 2.15), 200px);
+    --tile: clamp(100px, calc(100vh - 520px), 200px);
     padding: 1.1rem 0 0;
   }
 
@@ -229,11 +215,8 @@
   :global(.dark) .text a { color: #a5b4fc; border-bottom-color: rgba(165,180,252,0.3); }
   :global(.dark) .text a:hover { border-bottom-color: #a5b4fc; }
 
-  /* ── Animations under the bio: three FalCom clips, then UAV (Rendezvous hidden) ── */
+  /* ── Animations under the bio: three FalCom clips and UAV in one row (Rendezvous hidden) ── */
   .clips {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
     margin-top: 0.3rem;
   }
   .clip-row { display: flex; gap: 10px; }
@@ -241,7 +224,7 @@
   .clip {
     box-sizing: border-box;
     display: block;
-    width: var(--tile);
+    width: min(var(--tile), calc((100% - 30px) / 4));
     min-width: 0;
     aspect-ratio: 1 / 1;
     object-fit: contain;
@@ -249,15 +232,13 @@
     border: 1px solid #e5e7eb;
     border-radius: 4px;
   }
-  .r2 .clip { width: calc(var(--tile) * 1.15); }
   :global(.dark) .clip { border-color: rgba(255,255,255,0.12); }
 
   @media (max-width: 640px) {
     .home { padding-top: 1.25rem; }
     .intro { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
     .card { max-width: 220px; }
-    .clips, .clip-row { gap: 8px; }
-    .r1 .clip { width: calc((100% - 16px) / 3); }
-    .r2 .clip { width: calc((100% - 8px) / 2); }
+    .clip-row { gap: 6px; }
+    .clip { width: calc((100% - 18px) / 4); }
   }
 </style>
